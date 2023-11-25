@@ -1,5 +1,5 @@
 ## 1.8.x
-Blocked damage can be customized via data packs by changing Shield Definitions in the shield_definitions folder in the mods namespace.
+Blocked damage can be customized via data packs by changing Shield Definitions in the shield_definitions folder in the mods namespace.  
 `blocked_damage` also works for other mods' shields.
 
 Example: `shieldsplus/shield_definitions/golden_shield.json`
